@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-12T01:33:36.908Z",
+  "generatedAt": "2026-12-12T19:43:23.402Z",
   "status": "live-with-fallbacks",
   "windowDays": 400,
   "sources": [
@@ -10,7 +10,7 @@
       "status": "error",
       "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
       "eventCount": 0,
-      "checkedAt": "2026-12-12T01:33:36.295Z",
+      "checkedAt": "2026-12-12T19:43:22.796Z",
       "message": "No upcoming FOMC meetings parsed"
     },
     {
@@ -19,7 +19,7 @@
       "status": "ok",
       "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
       "eventCount": 9,
-      "checkedAt": "2026-12-12T01:33:36.895Z"
+      "checkedAt": "2026-12-12T19:43:23.402Z"
     },
     {
       "id": "boe",
@@ -27,7 +27,7 @@
       "status": "ok",
       "url": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates",
       "eventCount": 1,
-      "checkedAt": "2026-12-12T01:33:36.792Z"
+      "checkedAt": "2026-12-12T19:43:23.373Z"
     },
     {
       "id": "boj",
@@ -35,7 +35,7 @@
       "status": "ok",
       "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/",
       "eventCount": 9,
-      "checkedAt": "2026-12-12T01:33:36.552Z"
+      "checkedAt": "2026-12-12T19:43:23.089Z"
     },
     {
       "id": "bls",
@@ -43,7 +43,7 @@
       "status": "fallback",
       "url": "https://www.bls.gov/schedule/news_release/bls.ics",
       "eventCount": 1,
-      "checkedAt": "2026-12-12T01:33:36.538Z",
+      "checkedAt": "2026-12-12T19:43:22.995Z",
       "message": "Invalid time zone specified: US-Eastern"
     },
     {
@@ -52,7 +52,7 @@
       "status": "error",
       "url": "https://www.treasurydirect.gov/TA_WS/securities/announced?format=json&days=90",
       "eventCount": 0,
-      "checkedAt": "2026-12-12T01:33:36.908Z",
+      "checkedAt": "2026-12-12T19:43:23.099Z",
       "message": "No coupon Treasury auctions parsed"
     },
     {
@@ -61,7 +61,7 @@
       "status": "ok",
       "url": "https://home.treasury.gov/policy-issues/financing-the-government/quarterly-refunding/most-recent-quarterly-refunding-documents",
       "eventCount": 2,
-      "checkedAt": "2026-12-12T01:33:36.588Z"
+      "checkedAt": "2026-12-12T19:43:23.056Z"
     }
   ],
   "events": [
