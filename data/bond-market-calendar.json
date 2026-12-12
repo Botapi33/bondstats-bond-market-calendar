@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-11T05:54:27.197Z",
+  "generatedAt": "2026-12-12T01:33:36.908Z",
   "status": "live-with-fallbacks",
   "windowDays": 400,
   "sources": [
     {
       "id": "fed",
       "name": "Federal Reserve",
-      "status": "fallback",
+      "status": "error",
       "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-      "eventCount": 1,
-      "checkedAt": "2026-12-11T05:54:26.626Z",
+      "eventCount": 0,
+      "checkedAt": "2026-12-12T01:33:36.295Z",
       "message": "No upcoming FOMC meetings parsed"
     },
     {
@@ -19,7 +19,7 @@
       "status": "ok",
       "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
       "eventCount": 9,
-      "checkedAt": "2026-12-11T05:54:27.182Z"
+      "checkedAt": "2026-12-12T01:33:36.895Z"
     },
     {
       "id": "boe",
@@ -27,7 +27,7 @@
       "status": "ok",
       "url": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates",
       "eventCount": 1,
-      "checkedAt": "2026-12-11T05:54:27.197Z"
+      "checkedAt": "2026-12-12T01:33:36.792Z"
     },
     {
       "id": "boj",
@@ -35,7 +35,7 @@
       "status": "ok",
       "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/",
       "eventCount": 9,
-      "checkedAt": "2026-12-11T05:54:27.066Z"
+      "checkedAt": "2026-12-12T01:33:36.552Z"
     },
     {
       "id": "bls",
@@ -43,7 +43,7 @@
       "status": "fallback",
       "url": "https://www.bls.gov/schedule/news_release/bls.ics",
       "eventCount": 1,
-      "checkedAt": "2026-12-11T05:54:27.058Z",
+      "checkedAt": "2026-12-12T01:33:36.538Z",
       "message": "Invalid time zone specified: US-Eastern"
     },
     {
@@ -52,7 +52,7 @@
       "status": "error",
       "url": "https://www.treasurydirect.gov/TA_WS/securities/announced?format=json&days=90",
       "eventCount": 0,
-      "checkedAt": "2026-12-11T05:54:27.137Z",
+      "checkedAt": "2026-12-12T01:33:36.908Z",
       "message": "No coupon Treasury auctions parsed"
     },
     {
@@ -61,26 +61,10 @@
       "status": "ok",
       "url": "https://home.treasury.gov/policy-issues/financing-the-government/quarterly-refunding/most-recent-quarterly-refunding-documents",
       "eventCount": 2,
-      "checkedAt": "2026-12-11T05:54:27.080Z"
+      "checkedAt": "2026-12-12T01:33:36.588Z"
     }
   ],
   "events": [
-    {
-      "id": "fed-2026-12-09",
-      "sourceId": "fed",
-      "date": "2026-12-09",
-      "time": "14:00",
-      "timeZone": "America/New_York",
-      "timeLabel": "14:00 ET",
-      "datetimeUtc": "2026-12-09T19:00:00Z",
-      "title": "FOMC Rate Decision",
-      "category": "Central Banks",
-      "region": "United States",
-      "impact": "critical",
-      "sourceName": "Federal Reserve",
-      "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-      "whyItMatters": "The FOMC decision directly reprices the expected policy path, front-end Treasury yields and the shape of the global yield curve."
-    },
     {
       "id": "bls-cpi-2026-12-10",
       "sourceId": "bls",
