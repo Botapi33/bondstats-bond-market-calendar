@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-19T23:04:59.906Z",
+  "generatedAt": "2026-12-20T05:07:34.741Z",
   "status": "live-with-fallbacks",
   "windowDays": 400,
   "sources": [
@@ -10,7 +10,7 @@
       "status": "error",
       "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
       "eventCount": 0,
-      "checkedAt": "2026-12-19T23:04:59.409Z",
+      "checkedAt": "2026-12-20T05:07:33.871Z",
       "message": "No upcoming FOMC meetings parsed"
     },
     {
@@ -19,15 +19,15 @@
       "status": "ok",
       "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
       "eventCount": 8,
-      "checkedAt": "2026-12-19T23:04:59.905Z"
+      "checkedAt": "2026-12-20T05:07:34.714Z"
     },
     {
       "id": "boe",
       "name": "Bank of England",
       "status": "ok",
       "url": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates",
-      "eventCount": 2,
-      "checkedAt": "2026-12-19T23:04:59.543Z"
+      "eventCount": 1,
+      "checkedAt": "2026-12-20T05:07:34.602Z"
     },
     {
       "id": "boj",
@@ -35,7 +35,7 @@
       "status": "ok",
       "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/",
       "eventCount": 9,
-      "checkedAt": "2026-12-19T23:04:59.637Z"
+      "checkedAt": "2026-12-20T05:07:34.517Z"
     },
     {
       "id": "bls",
@@ -43,7 +43,7 @@
       "status": "error",
       "url": "https://www.bls.gov/schedule/news_release/bls.ics",
       "eventCount": 0,
-      "checkedAt": "2026-12-19T23:04:59.489Z",
+      "checkedAt": "2026-12-20T05:07:34.321Z",
       "message": "Invalid time zone specified: US-Eastern"
     },
     {
@@ -52,7 +52,7 @@
       "status": "error",
       "url": "https://www.treasurydirect.gov/TA_WS/securities/announced?format=json&days=90",
       "eventCount": 0,
-      "checkedAt": "2026-12-19T23:04:59.513Z",
+      "checkedAt": "2026-12-20T05:07:34.740Z",
       "message": "No coupon Treasury auctions parsed"
     },
     {
@@ -61,27 +61,10 @@
       "status": "ok",
       "url": "https://home.treasury.gov/policy-issues/financing-the-government/quarterly-refunding/most-recent-quarterly-refunding-documents",
       "eventCount": 2,
-      "checkedAt": "2026-12-19T23:04:59.496Z"
+      "checkedAt": "2026-12-20T05:07:34.398Z"
     }
   ],
   "events": [
-    {
-      "id": "boe-bank-of-england-rate-decision-2026-12-17",
-      "sourceId": "boe",
-      "date": "2026-12-17",
-      "time": "12:00",
-      "timeZone": "Europe/London",
-      "timeLabel": "12:00 London",
-      "datetimeUtc": "2026-12-17T12:00:00.000Z",
-      "title": "Bank of England Rate Decision",
-      "category": "Central Banks",
-      "region": "United Kingdom",
-      "impact": "critical",
-      "sourceName": "Bank of England",
-      "sourceUrl": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates",
-      "whyItMatters": "Bank Rate decisions move gilt yields, sterling rates and expectations for the UK inflation-policy trade-off.",
-      "meta": {}
-    },
     {
       "id": "boj-bank-of-japan-monetary-policy-decision-2026-12-18",
       "sourceId": "boj",
