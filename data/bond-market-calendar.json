@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-20T23:36:56.621Z",
+  "generatedAt": "2026-12-21T05:45:18.746Z",
   "status": "live-with-fallbacks",
   "windowDays": 400,
   "sources": [
@@ -10,7 +10,7 @@
       "status": "error",
       "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
       "eventCount": 0,
-      "checkedAt": "2026-12-20T23:36:55.867Z",
+      "checkedAt": "2026-12-21T05:45:17.942Z",
       "message": "No upcoming FOMC meetings parsed"
     },
     {
@@ -19,7 +19,7 @@
       "status": "ok",
       "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
       "eventCount": 8,
-      "checkedAt": "2026-12-20T23:36:56.621Z"
+      "checkedAt": "2026-12-21T05:45:18.650Z"
     },
     {
       "id": "boe",
@@ -27,15 +27,15 @@
       "status": "ok",
       "url": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates",
       "eventCount": 1,
-      "checkedAt": "2026-12-20T23:36:56.364Z"
+      "checkedAt": "2026-12-21T05:45:18.129Z"
     },
     {
       "id": "boj",
       "name": "Bank of Japan",
       "status": "ok",
       "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/",
-      "eventCount": 9,
-      "checkedAt": "2026-12-20T23:36:56.286Z"
+      "eventCount": 8,
+      "checkedAt": "2026-12-21T05:45:18.746Z"
     },
     {
       "id": "bls",
@@ -43,7 +43,7 @@
       "status": "error",
       "url": "https://www.bls.gov/schedule/news_release/bls.ics",
       "eventCount": 0,
-      "checkedAt": "2026-12-20T23:36:56.248Z",
+      "checkedAt": "2026-12-21T05:45:18.243Z",
       "message": "Invalid time zone specified: US-Eastern"
     },
     {
@@ -52,7 +52,7 @@
       "status": "error",
       "url": "https://www.treasurydirect.gov/TA_WS/securities/announced?format=json&days=90",
       "eventCount": 0,
-      "checkedAt": "2026-12-20T23:36:56.555Z",
+      "checkedAt": "2026-12-21T05:45:18.301Z",
       "message": "No coupon Treasury auctions parsed"
     },
     {
@@ -61,27 +61,10 @@
       "status": "ok",
       "url": "https://home.treasury.gov/policy-issues/financing-the-government/quarterly-refunding/most-recent-quarterly-refunding-documents",
       "eventCount": 2,
-      "checkedAt": "2026-12-20T23:36:56.283Z"
+      "checkedAt": "2026-12-21T05:45:18.353Z"
     }
   ],
   "events": [
-    {
-      "id": "boj-bank-of-japan-monetary-policy-decision-2026-12-18",
-      "sourceId": "boj",
-      "date": "2026-12-18",
-      "time": null,
-      "timeZone": "Asia/Tokyo",
-      "timeLabel": "Time varies",
-      "datetimeUtc": null,
-      "title": "Bank of Japan Monetary Policy Decision",
-      "category": "Central Banks",
-      "region": "Japan",
-      "impact": "critical",
-      "sourceName": "Bank of Japan",
-      "sourceUrl": "https://www.boj.or.jp/en/mopo/mpmsche_minu/",
-      "whyItMatters": "BoJ decisions can trigger sharp moves in JGB yields, the yen and global term premia because Japan is a major source of cross-border capital.",
-      "meta": {}
-    },
     {
       "id": "treasury-refunding-u-s-treasury-quarterly-refunding-announcement-2027-01-15",
       "sourceId": "treasury-refunding",
